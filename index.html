@@ -3,226 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dona Redonda | Cosméticos, perfumaria e variedades em Lagoa Santa</title>
-<meta name="description" content="Dona Redonda, na Vila Maria, em Lagoa Santa: cosméticos, perfumaria, presentes e variedades. Consultoria Natura. Chame no WhatsApp.">
+<title>Dona Redonda | Cosméticos, perfumaria e variedades em Lagoa Santa, MG</title>
+<meta name="description" content="Dona Redonda, na Vila Maria, em Lagoa Santa: cosméticos, perfumaria, produtos para cabelo, presentes e consultoria Natura. Chame no WhatsApp.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2171bb">
+<meta name="theme-color" content="#081C36">
 <link rel="icon" href="assets/logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --blue:#2171bb; --blue-d:#175690; --navy:#0e2a47; --ink:#1b2430; --muted:#5d6672;
-  --paper:#fbf9f5; --line:#e4ded3; --wa:#17a34a;
-  --head:"Bricolage Grotesque",Georgia,serif; --body:"Figtree",system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--head);line-height:1.08;letter-spacing:-.02em;color:var(--navy)}
-
-/* botoes */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:600;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn svg{width:22px;height:22px;flex:none;fill:currentColor}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{background:#12853c}
-.btn-line{border-color:var(--navy);color:var(--navy)}
-.btn-line:hover{background:var(--navy);color:#fff}
-.btn-light{background:#fff;color:var(--blue-d)}
-.btn:focus-visible,a:focus-visible{outline:3px solid #f5b83d;outline-offset:3px}
-
-/* cabecalho */
-header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--head);font-weight:800;font-size:1.25rem;color:var(--navy)}
-.brand img{width:44px;height:44px;border-radius:50%}
-nav{display:flex;gap:26px;font-weight:500;color:var(--muted);font-size:.97rem}
-nav a:hover{color:var(--blue)}
-header .btn{padding:11px 18px;font-size:.95rem}
-
-/* hero */
-.hero{padding:56px 0 72px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.eyebrow{font-weight:600;color:var(--blue-d);font-size:.92rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:16px}
-.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800;margin-bottom:20px}
-.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:30px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:.95rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
-.facts strong{color:var(--ink);font-weight:600}
-.hero figure{position:relative}
-.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
-.hero figcaption{margin-top:10px;font-size:.85rem;color:var(--muted)}
-
-/* loja */
-section{padding:76px 0}
-.head{max-width:560px;margin-bottom:38px}
-.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:12px;font-weight:800}
-.head p{color:var(--muted)}
-.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(0,1fr);gap:14px}
-.mosaic figure{position:relative;overflow:hidden;border-radius:6px;background:#ddd;aspect-ratio:1/1}
-.mosaic img{width:100%;height:100%;object-fit:cover}
-.mosaic figcaption{position:absolute;left:0;bottom:0;right:0;padding:26px 16px 12px;color:#fff;font-weight:600;font-size:.95rem;background:linear-gradient(transparent,rgba(10,20,32,.72))}
-.m1{grid-column:span 2;grid-row:span 2;aspect-ratio:auto!important}
-.m4{grid-column:span 2;aspect-ratio:2/1!important}
-.note{margin-top:18px;color:var(--muted);font-size:.95rem}
-
-/* natura */
-.natura{background:var(--blue);color:#fff;padding:0}
-.natura .wrap{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center}
-.natura .txt{padding:76px 0}
-.natura h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px;font-weight:800}
-.natura p{opacity:.92;max-width:28em;margin-bottom:26px}
-.natura .acts{display:flex;flex-wrap:wrap;gap:12px}
-.natura .pic{padding:56px 0}
-.natura .pic img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
-
-/* como pedir */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;border-top:1px solid var(--line);padding-top:34px}
-.steps b{display:block;font-family:var(--head);font-size:3rem;color:var(--blue);line-height:1;margin-bottom:10px}
-.steps h3{font-size:1.25rem;margin-bottom:6px}
-.steps p{color:var(--muted);font-size:.97rem}
-
-/* onde */
-.where .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;border-top:1px solid var(--line);padding-top:56px}
-.where address{font-style:normal;margin:6px 0 22px;font-size:1.15rem}
-.where dl{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;margin:48px 0 26px;font-size:1.05rem}
-.where dt{color:var(--muted)}
-.where dd{font-weight:600}
-
-/* final */
-.final{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
-.final h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:10px}
-.final p{opacity:.85;margin-bottom:26px}
-footer{padding:26px 0;font-size:.88rem;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-footer img{width:30px;height:30px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:8px}
-
-/* botao flutuante */
-.fab{position:fixed;right:20px;bottom:20px;z-index:30;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .15s}
-.fab:hover{transform:scale(1.06)}
-.fab svg{width:34px;height:34px;fill:#fff}
-
-@media(max-width:860px){
-  nav{display:none}
-  .hero{padding:32px 0 52px}
-  .hero .wrap,.natura .wrap,.where .wrap{grid-template-columns:1fr}
-  .hero .wrap{gap:30px}
-  .hero figure img{aspect-ratio:4/3}
-  .natura .wrap{gap:0}
-  .natura .txt{padding:56px 0 32px}
-  .natura .pic{padding:0 0 56px}
-  .where dl{margin-top:8px}
-  .natura .pic img{aspect-ratio:4/3}
-  .steps{grid-template-columns:1fr;gap:28px}
-  .mosaic{grid-template-columns:repeat(2,1fr);gap:10px}
-  .m1{grid-column:span 2;grid-row:auto;aspect-ratio:4/3!important}
-  .m4{grid-column:span 2;aspect-ratio:2/1!important}
-  section{padding:56px 0}
-  header .btn span.long{display:none}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="apple-touch-icon" href="assets/logo.jpg">
+<link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/fachada.jpg" as="image">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Store","name":"Dona Redonda","url":"https://daniloarfaria.github.io/site-dona-redonda/","image":"https://daniloarfaria.github.io/site-dona-redonda/assets/img/fachada.jpg","telephone":"+5531985272456","address":{"@type":"PostalAddress","streetAddress":"Av. Pinto Alves, 3221 B","addressLocality":"Lagoa Santa","addressRegion":"MG","postalCode":"33400-000","addressCountry":"BR"},"sameAs":["https://www.instagram.com/donaredondals/"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Onde fica a Dona Redonda?","acceptedAnswer":{"@type":"Answer","text":"Na Av. Pinto Alves, 3221 B, bairro Vila Maria, em Lagoa Santa, MG."}},
+{"@type":"Question","name":"A Dona Redonda atende pelo WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Sim. O WhatsApp é (31) 98527-2456. Conte o que você procura e a loja responde com as opções."}},
+{"@type":"Question","name":"A loja trabalha com Natura?","acceptedAnswer":{"@type":"Answer","text":"Sim. A Dona Redonda tem consultoria Natura. Você pode ver o catálogo online ou pedir pelo WhatsApp."}},
+{"@type":"Question","name":"Posso confirmar se um produto está disponível antes de ir à loja?","acceptedAnswer":{"@type":"Answer","text":"Pode. Mande o nome do produto pelo WhatsApp e confirme a disponibilidade e o valor antes de passar na loja."}},
+{"@type":"Question","name":"Qual é o horário de funcionamento?","acceptedAnswer":{"@type":"Answer","text":"Para o horário atualizado, chame no WhatsApp (31) 98527-2456 ou ligue para (31) 3681-7071."}}
+]}]}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.5 5v5.2l4 2.4-.75 1.25L11 13V7z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.2 5.8a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></symbol>
 </svg>
 
-<header><div class="wrap">
-  <a href="#" class="brand"><img src="assets/logo.jpg" alt="Logo Dona Redonda" width="44" height="44">Dona Redonda</a>
-  <nav aria-label="Principal"><a href="#loja">A loja</a><a href="#natura">Natura</a><a href="#pedir">Como pedir</a><a href="#onde">Onde estamos</a></nav>
-  <a class="btn btn-wa" href="https://wa.me/5531985272456?text=Oi!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Pedir<span class="long"> pelo WhatsApp</span></span></a>
-</div></header>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-<main>
-<div class="hero"><div class="wrap">
-  <div>
-    <p class="eyebrow">Vila Maria, Lagoa Santa</p>
-    <h1>Tudo que você precisa, pertinho de você.</h1>
-    <p class="lead">Cosméticos, perfumaria, presentes e variedades na Av. Pinto Alves. Conte o que procura no WhatsApp e a gente separa para você.</p>
-    <div class="cta">
-      <a class="btn btn-wa" href="https://wa.me/5531985272456?text=Oi!%20Quero%20saber%20o%20que%20voc%C3%AAs%20t%C3%AAm%20na%20loja" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Ver o que tem na loja</a>
-      <a class="btn btn-line" href="#onde">Como chegar</a>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="nav__logo" href="#topo" aria-label="Dona Redonda, início"><img src="assets/logo.jpg" alt="" width="48" height="48">Dona Redonda</a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#produtos">Produtos</a><a href="#natura">Natura</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--whats btn--sm" href="https://wa.me/5531985272456?text=Oi!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Pedir<span class="hide-sm">&nbsp;pelo WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="topo">
+  <div class="container hero__grid">
+    <div>
+      <h1 class="eyebrow">Cosméticos, perfumaria e variedades em Lagoa Santa, MG</h1>
+      <p class="hero__title">Tudo que você precisa, <em>pertinho de você.</em></p>
+      <p class="hero__lead">Perfumaria, cuidados com o cabelo, presentes e consultoria Natura na Vila Maria. Conte o que procura no WhatsApp e a gente separa para você.</p>
+      <div class="hero__cta">
+        <a class="btn btn--whats btn--lg" href="https://wa.me/5531985272456?text=Oi!%20Quero%20saber%20o%20que%20voc%C3%AAs%20t%C3%AAm%20na%20loja" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Ver o que tem na loja</a>
+        <a class="btn btn--ghost btn--lg" href="#produtos">Conhecer os produtos</a>
+      </div>
+      <p class="hero__proud">Orgulhosamente atendendo Lagoa Santa, MG</p>
     </div>
-    <div class="facts">
-      <span><strong>Endereço</strong> Av. Pinto Alves, 3221 B</span>
-      <span><strong>WhatsApp</strong> (31) 98527-2456</span>
-    </div>
-  </div>
-  <figure>
-    <img src="assets/fachada.jpg" alt="Fachada da loja Dona Redonda, com prateleiras de produtos" width="640" height="640">
-    <figcaption>A loja na Av. Pinto Alves, Vila Maria.</figcaption>
-  </figure>
-</div></div>
-
-<section id="loja"><div class="wrap">
-  <div class="head">
-    <h2>Dentro da loja</h2>
-    <p>Prateleiras cheias, de perfumaria a produtos para o cabelo. Se não viu o que procura, pergunte.</p>
-  </div>
-  <div class="mosaic">
-    <figure class="m1"><img src="assets/prateleiras.jpg" alt="Prateleiras com perfumes e kits de presente" loading="lazy"><figcaption>Perfumaria e kits</figcaption></figure>
-    <figure class="m2"><img src="assets/presentes.jpg" alt="Caixas de presente na vitrine" loading="lazy"><figcaption>Presentes</figcaption></figure>
-    <figure class="m3"><img src="assets/cabelos.jpg" alt="Shampoo e máscara de crescimento fortificado" loading="lazy"><figcaption>Cuidados com o cabelo</figcaption></figure>
-    <figure class="m4"><img src="assets/cabelos2.jpg" alt="Linha de produtos para cachos" loading="lazy" style="object-position:center 35%"><figcaption>Linha para cachos</figcaption></figure>
-  </div>
-  <p class="note">Valores e disponibilidade variam. Chame no WhatsApp para confirmar o produto e o preço do dia.</p>
-</div></section>
-
-<section class="natura" id="natura"><div class="wrap">
-  <div class="txt">
-    <h2>Consultoria Natura</h2>
-    <p>A Dona Redonda atende Natura em Lagoa Santa. Veja o catálogo online ou peça direto no WhatsApp, com ajuda para escolher o produto certo.</p>
-    <div class="acts">
-      <a class="btn btn-light" href="https://www.natura.com.br/consultoria/donaredonda" target="_blank" rel="noopener">Ver o catálogo Natura</a>
-      <a class="btn btn-line" style="color:#fff;border-color:#fff" href="https://wa.me/5531985272456?text=Oi!%20Quero%20pedir%20produtos%20Natura" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir Natura pelo WhatsApp</a>
+    <div class="hero__media">
+      <div class="arch"><img src="assets/img/fachada.jpg" alt="Fachada da loja Dona Redonda, na Vila Maria" width="640" height="640" fetchpriority="high"></div>
+      <span class="chip chip--a"><i></i>Av. Pinto Alves, 3221 B</span>
+      <span class="chip chip--b"><i></i>Consultoria Natura</span>
     </div>
   </div>
-  <div class="pic"><img src="assets/natura.jpg" alt="Creme para o corpo Tododia Natura" loading="lazy"></div>
-</div></section>
+</section>
 
-<section id="pedir"><div class="wrap">
-  <div class="head"><h2>Como pedir</h2></div>
-  <div class="steps">
-    <div><b>1</b><h3>Chame no WhatsApp</h3><p>Diga o que procura ou peça o catálogo.</p></div>
-    <div><b>2</b><h3>Receba as opções</h3><p>Você vê produtos e valores sem sair de casa.</p></div>
-    <div><b>3</b><h3>Retire na loja</h3><p>Passe na Av. Pinto Alves ou combine a entrega pelo WhatsApp.</p></div>
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon__track">
+    <span>Perfumaria</span><span>Cuidados com o cabelo</span><span>Presentes</span><span>Natura</span><span>Variedades</span><span>Cosméticos</span>
+    <span>Perfumaria</span><span>Cuidados com o cabelo</span><span>Presentes</span><span>Natura</span><span>Variedades</span><span>Cosméticos</span>
   </div>
-</div></section>
+</div>
 
-<section class="where" id="onde"><div class="wrap">
-  <div>
-    <div class="head" style="margin-bottom:10px"><h2>Onde estamos</h2></div>
-    <address>Av. Pinto Alves, 3221 B<br>Vila Maria, Lagoa Santa, MG<br>CEP 33400-000</address>
-    <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Pinto+Alves,+3221,+Vila+Maria,+Lagoa+Santa,+MG" target="_blank" rel="noopener">Abrir a rota no Google Maps</a>
+<section class="section section--light" id="produtos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Produtos</span>
+      <h2>Do cabelo ao presente, <em>tudo num lugar só.</em></h2>
+      <p>Uma loja de bairro com variedade de verdade. Escolha uma linha e peça pelo WhatsApp.</p>
+    </div>
+    <div class="bento">
+      <article class="card card--a reveal">
+        <img src="assets/img/prateleiras.jpg" alt="Prateleiras com perfumes e kits de presente" loading="lazy">
+        <div class="card__body"><h3>Perfumaria e kits</h3><p>Perfumes e kits para o dia a dia e para presentear.</p>
+        <a class="card__link" href="https://wa.me/5531985272456?text=Oi!%20Quero%20ver%20os%20perfumes%20e%20kits" target="_blank" rel="noopener">Pedir pelo WhatsApp <span aria-hidden="true">&rarr;</span></a></div>
+      </article>
+      <article class="card card--b reveal">
+        <img src="assets/img/cabelos.jpg" alt="Shampoo e máscara de crescimento fortificado" loading="lazy">
+        <div class="card__body"><h3>Cuidados com o cabelo</h3><p>Shampoos, máscaras e tratamentos.</p>
+        <a class="card__link" href="https://wa.me/5531985272456?text=Oi!%20Quero%20ver%20os%20produtos%20para%20cabelo" target="_blank" rel="noopener">Pedir pelo WhatsApp <span aria-hidden="true">&rarr;</span></a></div>
+      </article>
+      <article class="card card--c reveal">
+        <img src="assets/img/presentes.jpg" alt="Caixas de presente na vitrine" loading="lazy">
+        <div class="card__body"><h3>Presentes</h3><p>Opções para datas especiais.</p>
+        <a class="card__link" href="https://wa.me/5531985272456?text=Oi!%20Quero%20ver%20op%C3%A7%C3%B5es%20de%20presente" target="_blank" rel="noopener">Pedir pelo WhatsApp <span aria-hidden="true">&rarr;</span></a></div>
+      </article>
+      <article class="card card--d reveal">
+        <img src="assets/img/cabelos2.jpg" alt="Linha de produtos para cachos" loading="lazy" style="object-position:center 35%">
+        <div class="card__body"><h3>Linha para cachos</h3><p>Produtos para definir, hidratar e cuidar dos cachos.</p>
+        <a class="card__link" href="https://wa.me/5531985272456?text=Oi!%20Quero%20ver%20a%20linha%20para%20cachos" target="_blank" rel="noopener">Pedir pelo WhatsApp <span aria-hidden="true">&rarr;</span></a></div>
+      </article>
+    </div>
+    <p class="note">Valores e disponibilidade variam. Confirme o produto e o preço do dia pelo WhatsApp.</p>
   </div>
-  <div class="contact">
-    <dl>
-      <dt>WhatsApp</dt><dd>(31) 98527-2456</dd>
-      <dt>Telefone</dt><dd>(31) 3681-7071</dd>
-      <dt>Horário</dt><dd>Consulte pelo WhatsApp</dd>
-    </dl>
-    <a class="btn btn-wa" href="https://wa.me/5531985272456?text=Oi!%20Quero%20saber%20o%20hor%C3%A1rio%20de%20funcionamento" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Confirmar o horário</a>
-  </div>
-</div></section>
+</section>
 
-<div class="final"><div class="wrap">
-  <h2>Procurando alguma coisa?</h2>
-  <p>Mande o nome do produto e a gente responde rápido.</p>
-  <a class="btn btn-wa" href="https://wa.me/5531985272456?text=Oi!%20Estou%20procurando%20um%20produto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Tirar minha dúvida agora</a>
-</div></div>
+<section class="section natura" id="natura">
+  <div class="container natura__grid">
+    <div class="reveal">
+      <span class="eyebrow">Consultoria Natura</span>
+      <h2>Natura com <em>atendimento de quem conhece você.</em></h2>
+      <p>A Dona Redonda atende Natura em Lagoa Santa. Veja o catálogo online ou peça direto no WhatsApp, com ajuda para escolher o produto certo.</p>
+      <div class="natura__acts">
+        <a class="btn btn--white btn--lg" href="https://www.natura.com.br/consultoria/donaredonda" target="_blank" rel="noopener">Ver o catálogo Natura</a>
+        <a class="btn btn--ghost btn--lg" href="https://wa.me/5531985272456?text=Oi!%20Quero%20pedir%20produtos%20Natura" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Pedir Natura pelo WhatsApp</a>
+      </div>
+    </div>
+    <div class="reveal"><div class="arch"><img src="assets/img/natura.jpg" alt="Creme para o corpo Tododia, da Natura" loading="lazy"></div></div>
+  </div>
+</section>
+
+<section class="section section--deep" id="atendimento">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Atendimento</span>
+      <h2>Do pedido à retirada, <em>sem complicação.</em></h2>
+      <p>Você escolhe como prefere ser atendido.</p>
+    </div>
+    <div class="list">
+      <div class="list__row reveal"><span class="list__n">01</span><div><h3>Chame no WhatsApp</h3><p>Diga o que procura ou peça o catálogo. Você recebe as opções e os valores sem sair de casa.</p></div><a class="btn btn--whats" href="https://wa.me/5531985272456?text=Oi!%20Quero%20fazer%20um%20pedido" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Chamar agora</a></div>
+      <div class="list__row reveal"><span class="list__n">02</span><div><h3>Escolha com ajuda</h3><p>Não sabe qual produto levar? Conte para quem é e o que você precisa, e a gente indica a melhor opção.</p></div><a class="btn btn--ghost" href="https://wa.me/5531985272456?text=Oi!%20Preciso%20de%20ajuda%20para%20escolher%20um%20produto" target="_blank" rel="noopener">Pedir ajuda</a></div>
+      <div class="list__row reveal"><span class="list__n">03</span><div><h3>Retire na loja</h3><p>Passe na Av. Pinto Alves, 3221 B, na Vila Maria. Para entrega, combine pelo WhatsApp.</p></div><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Pinto+Alves,+3221,+Vila+Maria,+Lagoa+Santa,+MG" target="_blank" rel="noopener">Como chegar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container reveal">
+    <h2>Procurando alguma coisa? <em>A gente separa pra você.</em></h2>
+    <p>Mande o nome do produto e confirme a disponibilidade antes de passar na loja.</p>
+    <a class="btn btn--whats btn--lg" href="https://wa.me/5531985272456?text=Oi!%20Estou%20procurando%20um%20produto" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Tirar minha dúvida agora</a>
+  </div>
+</section>
+
+<section class="section section--deep" id="duvidas">
+  <div class="container faq">
+    <div class="section__head reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas sobre a <em>Dona Redonda.</em></h2>
+    </div>
+    <div class="reveal">
+      <details><summary>Onde fica a Dona Redonda?</summary><div class="ans">Na Av. Pinto Alves, 3221 B, bairro Vila Maria, em Lagoa Santa, MG.</div></details>
+      <details><summary>A Dona Redonda atende pelo WhatsApp?</summary><div class="ans">Sim. O WhatsApp é (31) 98527-2456. Conte o que você procura e a loja responde com as opções.</div></details>
+      <details><summary>A loja trabalha com Natura?</summary><div class="ans">Sim. A Dona Redonda tem consultoria Natura. Você pode ver o catálogo online ou pedir pelo WhatsApp.</div></details>
+      <details><summary>Posso confirmar se um produto está disponível antes de ir à loja?</summary><div class="ans">Pode. Mande o nome do produto pelo WhatsApp e confirme a disponibilidade e o valor antes de passar na loja.</div></details>
+      <details><summary>Qual é o horário de funcionamento?</summary><div class="ans">Para o horário atualizado, chame no WhatsApp (31) 98527-2456 ou ligue para (31) 3681-7071.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--light" id="contato">
+  <div class="container contact">
+    <div class="reveal">
+      <span class="eyebrow">Fale conosco</span>
+      <h2>Venha nos <em>visitar.</em></h2>
+      <div class="info">
+        <div><span class="ic"><svg><use href="#i-pin"/></svg></span><p><small>Endereço</small><strong>Av. Pinto Alves, 3221 B<br>Vila Maria, Lagoa Santa, MG</strong></p></div>
+        <div><span class="ic"><svg><use href="#i-wa"/></svg></span><p><small>WhatsApp</small><strong>(31) 98527-2456</strong></p></div>
+        <div><span class="ic"><svg><use href="#i-phone"/></svg></span><p><small>Telefone</small><strong>(31) 3681-7071</strong></p></div>
+        <div><span class="ic"><svg><use href="#i-clock"/></svg></span><p><small>Horário</small><strong>Consulte pelo WhatsApp</strong></p></div>
+      </div>
+      <a class="btn btn--outline-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Pinto+Alves,+3221,+Vila+Maria,+Lagoa+Santa,+MG" target="_blank" rel="noopener">Abrir a rota no Google Maps</a>
+    </div>
+    <div class="form-card reveal">
+      <h3>Mande sua mensagem</h3>
+      <p class="sub">Conte o que você procura. Ao enviar, abrimos o WhatsApp da loja com a mensagem pronta.</p>
+      <form id="form-whats" novalidate>
+        <div class="field"><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="msg">O que você procura?</label><textarea id="msg" name="msg" required></textarea></div>
+        <button class="btn btn--whats btn--block btn--lg" type="submit"><svg class="icon"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+        <p class="fine">Você só envia a mensagem quando tocar em enviar no WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap">
-  <span><img src="assets/logo.jpg" alt="" width="30" height="30">Dona Redonda, Lagoa Santa, MG</span>
-  <span>Prévia de demonstração</span>
-</div></footer>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand"><img src="assets/logo.jpg" alt="" width="46" height="46">Dona Redonda</div>
+        <p>Cosméticos, perfumaria, presentes, variedades e consultoria Natura em Lagoa Santa, MG.</p>
+      </div>
+      <div><h4>Navegação</h4><ul><li><a href="#produtos">Produtos</a></li><li><a href="#natura">Natura</a></li><li><a href="#atendimento">Atendimento</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li>Av. Pinto Alves, 3221 B, Vila Maria</li><li>Lagoa Santa, MG, 33400-000</li><li><a href="https://wa.me/5531985272456" target="_blank" rel="noopener">WhatsApp (31) 98527-2456</a></li><li><a href="https://www.instagram.com/donaredondals/" target="_blank" rel="noopener">Instagram @donaredondals</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>&copy; 2026 Dona Redonda. Todos os direitos reservados.</span><span>Prévia de demonstração</span></div>
+  </div>
+</footer>
 
-<a class="fab" href="https://wa.me/5531985272456?text=Oi!%20Vim%20pelo%20site%20da%20Dona%20Redonda" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg><use href="#wa"/></svg></a>
+<a class="fab" href="https://wa.me/5531985272456?text=Oi!%20Vim%20pelo%20site%20da%20Dona%20Redonda" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
